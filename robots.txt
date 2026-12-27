@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 # Cuando publiques, descomenta y cambia TUUSUARIO:
-# Sitemap: https://TUUSUARIO.github.io/nivelle-accesorios/sitemap.xml
+Sitemap: https://nivelleaccesorios.github.io/nivelle-accesorios/sitemap.xml
